@@ -1,0 +1,12 @@
+{
+  "hidden": [512, 256],
+  "dropout": [0.4, 0.3],
+  "lr": 0.001,
+  "weight_decay": 0.1,
+  "label_smoothing": 0.1,
+  "batch_size": 256,
+  "max_epochs": 300,
+  "patience": 15,
+  "seeds": [1, 2, 3, 4, 5],
+  "external_tile": 768
+}
